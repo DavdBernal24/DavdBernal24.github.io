@@ -26,7 +26,7 @@ author_profile: true
 - **Intermediate Microeconomics**, University of Houston, Spring 2024<br>
   *Instructor: Piruz Saboury*
 
-- **Introduction to Econometrics**, University of Houston, Spring 2023, Fall2026<br>
+- **Introduction to Econometrics**, University of Houston, Spring 2023, Fall 2026<br>
   *Instructor: Dhanushka Peru*
 
 
